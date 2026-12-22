@@ -1,0 +1,266 @@
+[
+  {
+    "id": "restaurant-fpa",
+    "category": "financial",
+    "title": "UK Restaurant FP&A Model",
+    "type": "Financial planning & analysis",
+    "status": "Model workbook",
+    "year": "Project model",
+    "image": "assets/fmva-workflow.svg",
+    "alt": "Financial modelling workflow from source data to decision support",
+    "summary": "A driver-based restaurant financial planning model covering operating assumptions, revenue build, cost of goods sold, operating expenses, profit and loss, cash flow, dashboard outputs and model checks.",
+    "methods": [
+      "Revenue and operating-driver build",
+      "COGS and operating expense schedules",
+      "P&L and operating cash flow",
+      "Dashboard and model checks"
+    ],
+    "tools": [
+      "Excel",
+      "Financial modelling"
+    ],
+    "deliverable": "Download the Excel model",
+    "file": "downloads/UK_Restaurant_FPA_Professional_Model.xlsx",
+    "note": "The supplied workbook contains a README, Assumptions, Revenue Build, COGS, Opex, P&L, Cash Flow, Dashboard and Checks sheets. It is an operating FP&A model, not a fully integrated three-statement model."
+  },
+  {
+    "id": "monte-carlo",
+    "category": "financial",
+    "title": "Monte Carlo Modelling & Financial Risk",
+    "type": "Probabilistic financial modelling",
+    "status": "Learning exercises",
+    "year": "Python & Excel",
+    "image": "assets/bida-analytics-stack.svg",
+    "alt": "Conceptual analytics stack including simulation and governance",
+    "summary": "Five completed Monte Carlo exercises demonstrate how repeated random sampling can quantify uncertainty across probability, stock-price paths, portfolio loss exposure, net-income forecasts and capital-investment NPV. The work shows how a single-point estimate can be expanded into a distribution of possible outcomes, helping analysts examine downside risk, forecast dispersion and the probability of meeting a financial threshold.",
+    "methods": [
+      "Random-variable simulation",
+      "Stock-price path simulation",
+      "VaR at 90%, 95% and 99% confidence levels",
+      "Net-income and NPV distributions"
+    ],
+    "tools": [
+      "Python",
+      "Jupyter Notebook",
+      "Excel",
+      "NumPy",
+      "pandas"
+    ],
+    "deliverable": "Download all Monte Carlo exercises",
+    "file": "downloads/Monte_Carlo_Exercises.zip",
+    "note": "These are completed learning exercises, not independently validated investment forecasts. Simulation outputs depend on the input distributions, assumptions and historical data used; they should not be treated as investment recommendations."
+  },
+  {
+    "id": "uk-sme-growth",
+    "category": "statistical",
+    "title": "UK SME Financing & Economic Growth, 2011–2025",
+    "type": "Client econometric research",
+    "status": "Completed client research",
+    "year": "2011 Q2–2025 Q4",
+    "image": "assets/sme-research/uk-sme-financing-trend.png",
+    "alt": "Original Figure 4.2 showing the trend of SME financing in the United Kingdom from 2011 Q2 to 2025 Q4",
+    "summary": "A quarterly UK macroeconomic study examining SME financing and real GDP while accounting for CPIH inflation and the Bank Rate, using official ONS and Bank of England data.",
+    "methods": [
+      "Descriptive statistics and Pearson correlation",
+      "ADF and Phillips–Perron stationarity tests",
+      "ARDL bounds testing",
+      "First-differenced OLS with Newey–West HAC standard errors",
+      "Breusch–Godfrey, Breusch–Pagan, Shapiro–Wilk and CUSUM diagnostics"
+    ],
+    "tools": [
+      "R",
+      "RStudio",
+      "Time-series econometrics"
+    ],
+    "sample": "59 quarterly observations, 2011 Q2–2025 Q4",
+    "selected_findings": {
+      "ardl_bounds_f": 1.9521,
+      "ardl_bounds_p": 0.555,
+      "short_run_r_squared": 0.8369,
+      "d_ln_sme_financing_coefficient": -0.1829,
+      "d_ln_sme_financing_p": 0.0,
+      "d_inflation_coefficient": 0.0074,
+      "d_inflation_p": 0.0012,
+      "d_bank_rate_coefficient": -0.0038,
+      "d_bank_rate_p": 0.3587
+    },
+    "note": "The bounds test found no evidence of a stable long-run cointegrating relationship. Short-run estimates are associations, not causal effects. Aggregate SME lending and the limited quarterly sample are important constraints. The client report and underlying working data are not published in this portfolio.",
+    "visuals": [
+      "assets/sme-research/uk-real-gdp-trend.png",
+      "assets/sme-research/uk-sme-financing-trend.png",
+      "assets/sme-research/uk-cpih-inflation-trend.png",
+      "assets/sme-research/uk-bank-rate-trend.png",
+      "assets/sme-research/recursive-cusum-stability-test.png"
+    ],
+    "visual_note": "Original figures extracted from the supplied Chapter Four. The uploaded R file contains package installation commands only, not the underlying data or chart-generation code."
+  },
+  {
+    "id": "cbn-macro",
+    "category": "statistical",
+    "title": "CBN Communication and Inflation in Nigeria",
+    "type": "Monetary policy communication and inflation analysis",
+    "status": "Visual analysis",
+    "year": "CBN indicators",
+    "image": "assets/cbn/standardized-trends.png",
+    "alt": "Standardised trends of selected macroeconomic indicators",
+    "summary": "An empirical study of whether the Central Bank of Nigeria’s monetary policy communication is associated with inflation dynamics between March 2015 and December 2025. It analysed 56 MPC communiqués using FinBERT, VADER, Loughran–McDonald and hawkish/dovish text measures, combined them through PCA into a communication index, and matched the index to 130 monthly macroeconomic observations for ARDL analysis.",
+    "methods": [
+      "Trend visualisation",
+      "Comparative indicator review",
+      "Standardised series presentation"
+    ],
+    "tools": [
+      "Data analysis",
+      "Visualisation"
+    ],
+    "gallery": [
+      "assets/cbn/inflation-trend.png",
+      "assets/cbn/exchange-rate-trend.png",
+      "assets/cbn/mpr-trend.png",
+      "assets/cbn/communication-index-trend.png"
+    ],
+    "note": "The communication index had negative but statistically insignificant short-run and long-run coefficients in the reported ARDL model. The bounds test indicated a long-run relationship among the model variables, but this does not establish that CBN communication independently reduced inflation. Exchange-rate changes showed a significant short-run inflationary association. The source manuscript and portfolio charts are included; estimates have not been independently re-estimated for this website."
+  },
+  {
+    "id": "maryland-socioeconomic",
+    "category": "statistical",
+    "title": "Crime & Socioeconomic Patterns in Maryland",
+    "type": "Socioeconomic data analysis",
+    "status": "Visual analysis",
+    "year": "Maryland dataset",
+    "image": "assets/maryland/socioeconomic-crime-clusters.png",
+    "alt": "Socioeconomic and crime cluster visualisation for Maryland",
+    "summary": "An exploratory county-level analysis of crime and socioeconomic patterns in Maryland from 2015 to 2020. The project compares crime indicators with measures including median household income and unemployment, using trend analysis, comparative visualisation and cluster-oriented exploration to identify patterns that merit further investigation.",
+    "methods": [
+      "Crime-rate trend review",
+      "Income and crime comparison",
+      "Unemployment and crime comparison",
+      "Geographic and cluster visualisation"
+    ],
+    "tools": [
+      "Statistical analysis",
+      "Data visualisation"
+    ],
+    "gallery": [
+      "assets/maryland/average-crime-rate.png",
+      "assets/maryland/crime-rate-2020.png",
+      "assets/maryland/crime-trend.png",
+      "assets/maryland/crime-income.png",
+      "assets/maryland/crime-unemployment.png",
+      "assets/maryland/median-household-income.png",
+      "assets/maryland/unemployment-average.png"
+    ],
+    "note": "The visualisations are descriptive and exploratory. They do not establish that income or unemployment causes changes in crime. The available project package has gaps in the underlying source-data bundle, and the crime outcome units and provenance require confirmation before stronger statistical claims can be made."
+  },
+  {
+    "id": "ai-evidence",
+    "category": "datasci",
+    "title": "AI & Operations Research Evidence Pipeline",
+    "type": "Evidence synthesis framework",
+    "status": "Methodological framework",
+    "year": "Research workflow",
+    "image": "assets/ai-or-evidence-pipeline.svg",
+    "alt": "AI and Operations Research evidence pipeline diagram",
+    "summary": "A structured workflow for identifying, screening and extracting evidence, then separating quantitative synthesis from qualitative synthesis where pooling may not be appropriate.",
+    "methods": [
+      "Identification and screening",
+      "Eligibility and structured extraction",
+      "Comparability assessment",
+      "Quantitative and qualitative synthesis"
+    ],
+    "tools": [
+      "Evidence synthesis",
+      "Research methods",
+      "AI and Operations Research"
+    ],
+    "note": "This is a methodological workflow illustration. Evidence counts and pooled estimates are intentionally not claimed in the absence of source-level verification."
+  },
+  {
+    "id": "market-opportunity",
+    "category": "datasci",
+    "title": "Market Opportunity Mapping",
+    "type": "Business research framework",
+    "status": "Conceptual framework",
+    "year": "Opportunity discovery",
+    "image": "assets/market-opportunity-map.svg",
+    "alt": "Workflow from observed business problems to testable opportunities",
+    "summary": "A market opportunity research framework that organises observed customer and business problems into candidate opportunity themes. The work uses problem discovery, clustering and prioritisation to identify areas for further investigation, then proposes interviews and willingness-to-pay tests to assess whether the opportunities represent commercially meaningful demand.",
+    "methods": [
+      "Problem discovery",
+      "Pain-point clustering",
+      "Buyer-signal prioritisation",
+      "Interview and willingness-to-pay validation"
+    ],
+    "tools": [
+      "Business research",
+      "Market analysis",
+      "Decision frameworks"
+    ],
+    "note": "The opportunity areas are hypotheses for validation, not proven product-market fit. Online posts and expressed interest are exploratory signals, not representative survey evidence or proof of willingness to pay."
+  },
+  {
+    "id": "river-trent",
+    "category": "applied",
+    "title": "River Trent Environmental Evidence Framework",
+    "type": "Environmental research workflow",
+    "status": "Analytical framework",
+    "year": "Environmental evidence",
+    "image": "assets/hydropower-analysis-pipeline.svg",
+    "alt": "River Trent environmental evidence framework combining water quality, habitat and spatial time data",
+    "summary": "An analytical framework combining water-quality monitoring, river-habitat observations and spatial-temporal context to examine environmental patterns.",
+    "methods": [
+      "Water-quality indicators",
+      "River Habitat Survey data structure",
+      "Upstream and downstream context",
+      "Trend and multivariate analysis"
+    ],
+    "tools": [
+      "Environmental analytics",
+      "PCA",
+      "Evidence triangulation"
+    ],
+    "note": "The framework cautions that observed patterns and associations do not, by themselves, prove hydropower causation."
+  },
+  {
+    "id": "jakarta-water",
+    "category": "applied",
+    "title": "Jakarta Water Crisis",
+    "type": "Environmental and urban challenge",
+    "status": "Research visual",
+    "year": "Applied research",
+    "image": "assets/jakarta-water-crisis.webp",
+    "alt": "Research visual about the Jakarta water crisis",
+    "summary": "A visual research asset focused on water-related challenges in Jakarta and the broader urban and environmental context.",
+    "methods": [
+      "Issue framing",
+      "Environmental context",
+      "Research communication"
+    ],
+    "tools": [
+      "Applied research",
+      "Visual communication"
+    ],
+    "note": "The supplied package includes the visual asset but not its underlying report or source notes. Detailed findings are therefore not asserted."
+  },
+  {
+    "id": "niger-delta",
+    "category": "applied",
+    "title": "Niger Delta Oil Spills",
+    "type": "Environmental impact research",
+    "status": "Research visual",
+    "year": "Applied research",
+    "image": "assets/niger-delta-oil-spills.webp",
+    "alt": "Research visual about oil spills in the Niger Delta",
+    "summary": "A visual research asset addressing oil-spill issues in the Niger Delta and their environmental significance.",
+    "methods": [
+      "Issue framing",
+      "Environmental context",
+      "Research communication"
+    ],
+    "tools": [
+      "Applied research",
+      "Visual communication"
+    ],
+    "note": "The supplied package includes the visual asset but not its underlying report or source notes. Detailed findings are therefore not asserted."
+  }
+]

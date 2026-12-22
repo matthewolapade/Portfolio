@@ -1,189 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Matthew Olapade — Data Analyst, Statistical & Econometric Researcher, and AI & Advanced Analytics practitioner." />
-  <title>Matthew Olapade | Data, Research & Advanced Analytics</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
+  <meta name="description" content="Selected financial modelling, business analytics, statistical research, data science and applied research work by Matthew Olapade.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; upgrade-insecure-requests">
+  <title>Matthew Olapade | Financial Modelling, Analytics & Research</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top">Matthew <span>Olapade</span></a>
-      <nav>
-        <a href="#work">Selected Work</a>
-        <a href="#impact">Public Impact</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#contact">Contact</a>
+      <a class="brand" href="#top" aria-label="Matthew Olapade home"><span class="brand-mark">MO</span><span>Matthew Olapade<span class="brand-sub">Portfolio</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#work">Projects</a><a href="#categories">Areas</a><a href="#about">About</a><a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main id="main">
+    <section class="hero section" id="top">
       <div class="container hero-grid">
-        <div>
-          <div class="hero-identity"><img class="profile-photo" src="assets/matthew-olapade-portrait.jpg" alt="Portrait of Matthew Olapade"><div><p class="eyebrow">MATTHEW OLAPADE</p><p class="identity-caption">Data Analytics · Statistical &amp; Econometric Research · Advanced Analytics</p></div></div>
-          <p class="eyebrow">DATA • RESEARCH • DECISION SUPPORT</p>
-          <h1>Turning complex data and research questions into <span>decision-ready evidence.</span></h1>
-          <p class="hero-copy">Data Analyst, Statistical & Econometric Researcher, and AI & Advanced Analytics practitioner working across business, socioeconomic, environmental and public-health problems.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#work">Explore selected work</a>
-            <a class="btn btn-secondary" href="#contact">Get in touch</a>
-          </div>
-          <div class="hero-stats">
-            <div><strong>8</strong><span>Flagship case studies</span></div>
-            <div><strong>3</strong><span>Public-impact / communication projects</span></div>
-            <div><strong>4</strong><span>Core analytical domains</span></div>
-          </div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> FINANCIAL MODELLING · ANALYTICS · RESEARCH</p>
+          <h1>Turning complex information into <em>clearer decisions.</em></h1>
+          <p class="hero-lede">A portfolio of selected work across financial modelling, business analytics, statistical analysis, data science and applied research.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a><a class="text-link" href="#about">More about this portfolio <span aria-hidden="true">→</span></a></div>
+          <div class="hero-meta"><span><i class="status-dot"></i> Selected project work</span><span>Excel · Python · Research · Analytics</span></div>
         </div>
-        <aside class="hero-card">
-          <p class="card-kicker">CURRENT POSITIONING</p>
-          <h2>Research-grade analysis with business relevance.</h2>
-          <p>From NLP and econometrics to systematic reviews, environmental assessment, panel modelling and market intelligence.</p>
-          <div class="tag-list">
-            <span>NLP</span><span>Econometrics</span><span>Meta-analysis</span><span>Statistical Modelling</span><span>Market Intelligence</span><span>Public Health</span>
-          </div>
-        </aside>
+        <div class="hero-visual">
+          <div class="portrait-frame"><img src="assets/matthew-olapade-portrait.webp" alt="Portrait of Matthew Olapade" width="700" height="1000" fetchpriority="high"></div>
+          <div class="hero-note"><span class="note-kicker">WORKING APPROACH</span><strong>Evidence first.</strong><strong>Assumptions visible.</strong><strong>Decisions in focus.</strong></div>
+          <div class="hero-index">01 <span>/</span> PORTFOLIO</div>
+        </div>
       </div>
+      <div class="hero-bottom container"><span>SELECTED WORK & PROJECT MATERIALS</span><span class="scroll-cue">SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section id="work" class="section">
+    <section class="intro-strip" aria-label="Portfolio focus"><div class="container intro-strip-inner"><span>01 / MODEL</span><span>02 / ANALYSE</span><span>03 / INTERPRET</span><span>04 / COMMUNICATE</span></div></section>
+
+    <section class="section work-section" id="work">
       <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">SELECTED WORK</p><h2>Flagship case studies</h2></div>
-          <p>Curated for depth, technical range and real-world relevance — not a dump of every assignment or file.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card featured">
-            <div class="project-number">01</div><p class="project-type">NLP • ECONOMETRICS</p>
-            <h3>Central Bank Communication & Inflation Dynamics in Nigeria</h3>
-            <p>Construction of a monetary-policy Communication Index from CBN communiqués using FinBERT, VADER, Loughran–McDonald and hawkish/dovish measures, followed by PCA and ARDL analysis.</p>
-            <div class="chips"><span>FinBERT</span><span>PCA</span><span>ARDL</span><span>Time Series</span></div>
-            <a href="projects/cbn-communication.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">02</div><p class="project-type">CLIENT RESEARCH • ECONOMETRICS</p>
-            <h3>SME Financing & Economic Growth in the United Kingdom</h3>
-            <p>End-to-end client research examining SME financing, GDP growth, inflation and Bank Rate using time-series and econometric methods.</p>
-            <div class="chips"><span>ADF</span><span>ARDL</span><span>OLS</span><span>Client Research</span></div>
-            <a href="projects/uk-sme-financing.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">03</div><p class="project-type">ENVIRONMENTAL ANALYTICS</p><img class="project-visual" src="assets/hydropower-analysis-pipeline.svg" alt="Environmental evidence framework integrating water quality, habitat and trend analysis">
-            <h3>Beeston Hydropower Environmental Impact Assessment</h3>
-            <p>Assessment of water-quality and river-habitat patterns around Beeston Hydropower and the River Trent using long-term environmental data and multivariate analysis.</p>
-            <div class="chips"><span>EIA</span><span>PCA</span><span>Water Quality</span><span>Habitat Data</span></div>
-            <a href="projects/beeston-hydropower.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">04</div><p class="project-type">AI • OPERATIONS RESEARCH</p><img class="project-visual" src="assets/ai-or-evidence-pipeline.svg" alt="AI and Operations Research systematic-review evidence pipeline">
-            <h3>AI & Operations Research for Portfolio Optimisation</h3>
-            <p>Systematic review and quantitative meta-analysis of empirical evidence on AI- and OR-based portfolio optimisation.</p>
-            <div class="chips"><span>Meta-analysis</span><span>AI</span><span>OR</span><span>Evidence Synthesis</span></div>
-            <a href="projects/ai-or-portfolio.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">05</div><p class="project-type">EPIDEMIOLOGY • META-ANALYSIS</p>
-            <h3>Thoracoabdominal & Abdominal Aortic Aneurysms in Saudi Arabia</h3>
-            <p>Systematic review and meta-analysis synthesising epidemiological evidence on thoracoabdominal and abdominal aortic aneurysms.</p>
-            <div class="chips"><span>PRISMA</span><span>Random Effects</span><span>R</span><span>JBI</span></div>
-            <a href="projects/taaa-meta-analysis.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">06</div><p class="project-type">DATA ANALYTICS • PANEL • GIS</p><img class="project-visual" src="assets/maryland/socioeconomic-crime-clusters.png" alt="Maryland county socioeconomic-crime cluster map">
-            <h3>Maryland Crime & Socioeconomic Analytics</h3>
-            <p>County-level analysis combining data auditing, socioeconomic modelling, fixed effects, clustering and geospatial exploration for 2015–2020.</p>
-            <div class="chips"><span>Panel Data</span><span>OLS</span><span>Clustering</span><span>GIS</span></div>
-            <a href="projects/maryland-crime.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">07</div><p class="project-type">MARKET INTELLIGENCE</p><img class="project-visual" src="assets/market-opportunity-map.svg" alt="Market research workflow from observed problems to validation">
-            <h3>Market Opportunity Intelligence</h3>
-            <p>A structured research workflow moving from business-owner and startup research through problem clustering, buyer signals, opportunity mapping and due diligence.</p>
-            <div class="chips"><span>Market Research</span><span>Clustering</span><span>Opportunity Mapping</span><span>Due Diligence</span></div>
-            <a href="projects/market-opportunity.html" class="text-link">View case study →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">08</div><p class="project-type">FINANCIAL ANALYTICS • FP&A</p>
-            <h3>UK Restaurant Financial Planning & Analysis Model</h3>
-            <p>Professional rebuild of a restaurant operating model with linked revenue, COGS, payroll, P&L, cash flow, break-even and scenario analysis.</p>
-            <div class="chips"><span>FP&A</span><span>Excel</span><span>Scenario Analysis</span><span>Break-even</span></div>
-            <a href="projects/uk-restaurant-fpa.html" class="text-link">View case study →</a>
-          </article>
+        <div class="section-heading"><div><p class="eyebrow">THE WORK</p><h2>Selected projects<span class="heading-period">.</span></h2></div><p class="section-intro">A selection of models, analytical outputs and research frameworks. Each project is labelled according to the type of work and evidence available.</p></div>
+        <div class="filter-row" aria-label="Filter projects"><div class="filter-buttons" role="group" aria-label="Project category filters"><button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span data-count="all">10</span></button><button class="filter-button" type="button" data-filter="financial" aria-pressed="false">Financial <span data-count="financial">02</span></button><button class="filter-button" type="button" data-filter="statistical" aria-pressed="false">Statistical <span data-count="statistical">03</span></button><button class="filter-button" type="button" data-filter="datasci" aria-pressed="false">Data & AI <span data-count="datasci">02</span></button><button class="filter-button" type="button" data-filter="applied" aria-pressed="false">Applied research <span data-count="applied">03</span></button></div><p class="results-count" id="results-count" aria-live="polite">Showing 10 projects</p></div>
+        <div class="project-grid" id="project-grid">
+          <article class="project-card project-featured" data-category="financial"><a class="project-image" href="#project-restaurant" aria-label="View UK Restaurant FP&A Model"><img src="assets/fpa-five-year-forecast.svg" alt="Five-year restaurant revenue and operating loss forecast" loading="lazy"><span class="image-index">01 / FINANCIAL</span></a><div class="project-body"><div class="card-meta"><span>FINANCIAL MODELLING</span><span class="status-label">MODEL WORKBOOK</span></div><h3><a href="#project-restaurant">UK Restaurant FP&A Model</a></h3><p>Five-year restaurant forecast connecting revenue growth with operating performance and cash-flow planning.</p><div class="tag-list"><span>Excel</span><span>Forecasting</span><span>FP&amp;A</span></div><a class="card-link" href="#project-restaurant">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="financial"><a class="project-image" href="#project-monte-carlo" aria-label="View Monte Carlo modelling project"><img src="assets/bida-analytics-stack.svg" alt="Analytics stack illustration featuring Monte Carlo NPV" loading="lazy"><span class="image-index">02 / FINANCIAL</span></a><div class="project-body"><div class="card-meta"><span>RISK ANALYTICS</span><span class="status-label">LEARNING EXERCISES</span></div><h3><a href="#project-monte-carlo">Monte Carlo Modelling &amp; Financial Risk</a></h3><p>Five simulation exercises showing how uncertainty affects financial forecasts, risk measures and investment outcomes.</p><div class="tag-list"><span>Python</span><span>Jupyter</span><span>Excel</span></div><a class="card-link" href="#project-monte-carlo">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="statistical"><a class="project-image" href="#project-sme-growth" aria-label="View UK SME financing and economic growth econometric study"><img src="assets/sme-research/uk-sme-financing-trend.png" alt="Original Figure 4.2 showing the trend of SME financing in the United Kingdom from 2011 Q2 to 2025 Q4" loading="lazy"><span class="image-index">03 / STATISTICS</span></a><div class="project-body"><div class="card-meta"><span>ECONOMETRIC RESEARCH</span><span class="status-label">CLIENT RESEARCH</span></div><h3><a href="#project-sme-growth">UK SME Financing &amp; Economic Growth</a></h3><p>Quarterly UK macroeconomic analysis examining SME lending, real GDP, CPIH inflation and the Bank Rate using time-series econometrics.</p><div class="tag-list"><span>R / RStudio</span><span>ARDL</span><span>HAC regression</span></div><a class="card-link" href="#project-sme-growth">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="statistical"><a class="project-image" href="#project-cbn" aria-label="View macroeconomic indicator analysis"><img src="assets/cbn/standardized-trends.png" alt="Standardised macroeconomic indicator trends" loading="lazy"><span class="image-index">04 / STATISTICS</span></a><div class="project-body"><div class="card-meta"><span>ECONOMIC ANALYSIS</span><span class="status-label">VISUAL ANALYSIS</span></div><h3><a href="#project-cbn">Macroeconomic Indicator Trends</a></h3><p>A study of 56 CBN MPC communiqués and 130 monthly observations examining monetary policy communication and inflation dynamics.</p><div class="tag-list"><span>Economic data</span><span>Trend analysis</span></div><a class="card-link" href="#project-cbn">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="statistical"><a class="project-image" href="#project-maryland" aria-label="View Maryland crime and socioeconomic analysis"><img src="assets/maryland/socioeconomic-crime-clusters.png" alt="Socioeconomic and crime cluster visualisation" loading="lazy"><span class="image-index">05 / STATISTICS</span></a><div class="project-body"><div class="card-meta"><span>SOCIOECONOMIC ANALYSIS</span><span class="status-label">VISUAL ANALYSIS</span></div><h3><a href="#project-maryland">Crime &amp; Socioeconomic Patterns in Maryland</a></h3><p>Exploratory county-level analysis of Maryland crime patterns alongside household income and unemployment, 2015–2020.</p><div class="tag-list"><span>Data analysis</span><span>Visualisation</span></div><a class="card-link" href="#project-maryland">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="datasci"><a class="project-image" href="#project-ai" aria-label="View AI and Operations Research evidence pipeline"><img src="assets/ai-or-evidence-pipeline.svg" alt="AI and Operations Research evidence pipeline" loading="lazy"><span class="image-index">06 / DATA &amp; AI</span></a><div class="project-body"><div class="card-meta"><span>EVIDENCE SYNTHESIS</span><span class="status-label">METHODOLOGICAL FRAMEWORK</span></div><h3><a href="#project-ai">AI &amp; Operations Research Evidence Pipeline</a></h3><p>A structured workflow for screening, extracting and synthesising comparable research evidence.</p><div class="tag-list"><span>Research methods</span><span>Evidence synthesis</span></div><a class="card-link" href="#project-ai">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="datasci"><a class="project-image" href="#project-market" aria-label="View market opportunity mapping framework"><img src="assets/market-opportunity-map.svg" alt="Market opportunity mapping framework" loading="lazy"><span class="image-index">07 / DATA &amp; AI</span></a><div class="project-body"><div class="card-meta"><span>BUSINESS RESEARCH</span><span class="status-label">CONCEPTUAL FRAMEWORK</span></div><h3><a href="#project-market">Market Opportunity Mapping</a></h3><p>A structured market research framework for identifying, prioritising and validating candidate business opportunities.</p><div class="tag-list"><span>Market research</span><span>Strategy</span></div><a class="card-link" href="#project-market">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="applied"><a class="project-image" href="#project-river" aria-label="View River Trent environmental evidence framework"><img src="assets/hydropower-analysis-pipeline.svg" alt="River Trent environmental evidence framework" loading="lazy"><span class="image-index">08 / APPLIED</span></a><div class="project-body"><div class="card-meta"><span>ENVIRONMENTAL ANALYTICS</span><span class="status-label">ANALYTICAL FRAMEWORK</span></div><h3><a href="#project-river">River Trent Environmental Evidence Framework</a></h3><p>Combines water-quality, habitat and spatial-temporal evidence to examine environmental patterns.</p><div class="tag-list"><span>Environmental data</span><span>PCA</span></div><a class="card-link" href="#project-river">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="applied"><a class="project-image image-tall" href="#project-jakarta" aria-label="View Jakarta water crisis research visual"><img src="assets/jakarta-water-crisis.webp" alt="Jakarta water crisis research visual" loading="lazy"><span class="image-index">09 / APPLIED</span></a><div class="project-body"><div class="card-meta"><span>URBAN ENVIRONMENT</span><span class="status-label">RESEARCH VISUAL</span></div><h3><a href="#project-jakarta">Jakarta Water Crisis</a></h3><p>A visual research asset addressing water-related challenges in an urban environmental context.</p><div class="tag-list"><span>Applied research</span><span>Environment</span></div><a class="card-link" href="#project-jakarta">Explore project <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card" data-category="applied"><a class="project-image image-tall" href="#project-niger" aria-label="View Niger Delta oil spills research visual"><img src="assets/niger-delta-oil-spills.webp" alt="Niger Delta oil spills research visual" loading="lazy"><span class="image-index">10 / APPLIED</span></a><div class="project-body"><div class="card-meta"><span>ENVIRONMENTAL IMPACT</span><span class="status-label">RESEARCH VISUAL</span></div><h3><a href="#project-niger">Niger Delta Oil Spills</a></h3><p>A visual research asset addressing oil-spill issues and their environmental significance.</p><div class="tag-list"><span>Applied research</span><span>Environment</span></div><a class="card-link" href="#project-niger">Explore project <span aria-hidden="true">↗</span></a></div></article>
         </div>
       </div>
     </section>
 
-    <section id="impact" class="section impact-section">
-      <div class="container impact-grid">
-        <div>
-          <p class="eyebrow">PUBLIC IMPACT</p>
-          <h2>Reducing Maternal Mortality in Sokoto State</h2>
-          <p class="lead">A proposed pilot intervention for Dange Shuni LGA integrating community midwife training, emergency referral, transport and neonatal-care strengthening.</p>
-          <div class="chips"><span>Public Health</span><span>Health Systems</span><span>Maternal &amp; Neonatal Health</span><span>Intervention Design</span><span>Evaluation Framework</span></div>
-        </div>
-        <div class="impact-note">
-          <p class="card-kicker">PROJECT STATUS</p>
-          <h3>Proposed intervention — not an impact evaluation.</h3>
-          <p>The portfolio presents the intervention logic, delivery structure and evaluation framework without claiming that the programme was implemented or that mortality was reduced.</p>
-          <a href="projects/sokoto-maternal-mortality.html" class="text-link">View public-impact case study →</a>
-        </div>
+    <section class="section categories-section" id="categories"><div class="container"><div class="section-heading"><div><p class="eyebrow">AREAS OF WORK</p><h2>Four connected disciplines<span class="heading-period">.</span></h2></div><p class="section-intro">The categories organise the work without forcing every project into the same type of evidence or deliverable.</p></div>
+      <div class="category-grid">
+        <a class="category-card" href="#work" data-category-link="financial"><span class="category-no">01</span><span class="category-icon">↗</span><h3>Financial Modelling &amp; Business Analytics</h3><p>Operating models, forecasting, financial performance and risk-oriented analysis.</p><span class="category-arrow">View projects ↗</span></a>
+        <a class="category-card" href="#work" data-category-link="statistical"><span class="category-no">02</span><span class="category-icon">∑</span><h3>Statistical Analysis &amp; Research</h3><p>Quantitative analysis, economic indicators, patterns and research interpretation.</p><span class="category-arrow">View projects ↗</span></a>
+        <a class="category-card" href="#work" data-category-link="datasci"><span class="category-no">03</span><span class="category-icon">⌘</span><h3>Data Science, AI &amp; Technology</h3><p>Analytical workflows, evidence pipelines and structured problem-solving frameworks.</p><span class="category-arrow">View projects ↗</span></a>
+        <a class="category-card" href="#work" data-category-link="applied"><span class="category-no">04</span><span class="category-icon">◎</span><h3>Applied Research &amp; Socioeconomic Impact</h3><p>Environmental, urban and socioeconomic questions communicated through evidence.</p><span class="category-arrow">View projects ↗</span></a>
       </div>
-    </section>
+    </div></section>
 
-    <section id="communication" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">RESEARCH COMMUNICATION</p><h2>Public-facing evidence, clearly communicated</h2></div>
-          <p>Selected poster-based work demonstrating evidence synthesis, environmental/public-health communication and the ability to turn complex research into accessible visual narratives.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-number">P01</div><p class="project-type">ACADEMIC POSTER • WATER SECURITY</p>
-            <h3>Water Crisis in Jakarta, Indonesia</h3>
-            <p>Visual research synthesis connecting pollution and excessive groundwater abstraction with water insecurity, health, economic and environmental consequences, and sustainable water-management responses.</p>
-            <div class="chips"><span>Evidence Synthesis</span><span>Environmental Health</span><span>IWRM</span><span>Policy Communication</span></div>
-            <a href="projects/jakarta-water-crisis.html" class="text-link">View project →</a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">P02</div><p class="project-type">ACADEMIC POSTER • NIGERIA ENVIRONMENT</p>
-            <h3>Oil Spills in the Niger Delta</h3>
-            <p>Research communication on water contamination, ecosystem damage, disrupted livelihoods, health risks and the institutional challenges surrounding oil-spill response.</p>
-            <div class="chips"><span>Water Resources</span><span>Environmental Health</span><span>Livelihoods</span><span>Policy</span></div>
-            <a href="projects/niger-delta-oil-spills.html" class="text-link">View project →</a>
-          </article>
-        </div>
-        <p class="portfolio-note">Other verified poster work remains in the supporting research archive, including Green Crab, Rabbit Myxomatosis and Fiji climate-adaptation communication. The portfolio keeps those as supporting evidence rather than inflating the number of standalone projects.</p>
-      </div>
-    </section>
+    <section class="section detail-section" id="project-restaurant"><div class="container detail-grid"><div><p class="eyebrow">PROJECT 01 · FINANCIAL MODELLING</p><h2>UK Restaurant FP&amp;A Model</h2><p class="detail-lede">A driver-based operating model designed to connect commercial assumptions with financial outputs.</p><p>The workbook links operating assumptions to revenue, cost of goods sold, payroll, operating expenses, profit and loss and cash-flow planning. Its five-year forecast shows revenue rising from £192,689 in the baseline year to £310,327 in Year 5, while the operating loss narrows from £48,727 to £24,549 but remains negative.</p><div class="detail-tags"><span>Excel</span><span>Revenue build</span><span>COGS</span><span>Opex</span><span>P&amp;L</span><span>Cash flow</span></div><a class="button button-primary" href="downloads/UK_Restaurant_FPA_Professional_Model.xlsx" download>Download Excel model ↓</a></div><div class="detail-panel"><h3>What the forecast says</h3><p>Growth improves the operating result, but the business does not reach operating break-even within the five-year forecast. This highlights the need to address the cost base and validate the commercial assumptions, not rely on revenue growth alone.</p><h3>Workbook structure</h3><ol><li>README &amp; assumptions</li><li>Revenue build</li><li>COGS and operating expenses</li><li>Profit and loss</li><li>Operating cash flow</li><li>Dashboard and model checks</li></ol><p class="caveat">Scope note: this is an operating FP&amp;A model, not a fully integrated three-statement model.</p></div><figure class="fpa-chart"><img src="assets/fpa-five-year-forecast.svg" alt="Five-year restaurant revenue and operating loss forecast" loading="lazy"><figcaption>Five-year forecast. Revenue increases, while the operating loss narrows but persists.</figcaption></figure></div></section>
 
-    <section id="capabilities" class="section">
-      <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">CAPABILITIES</p><h2>What the portfolio demonstrates</h2></div></div>
-        <div class="capability-grid">
-          <div><h3>Statistical & Econometric Research</h3><p>Time-series analysis, panel models, regression, stationarity testing, ARDL, diagnostics and evidence-led interpretation.</p></div>
-          <div><h3>AI & Advanced Analytics</h3><p>NLP, sentiment analysis, PCA, machine learning concepts, operations research and quantitative evidence synthesis.</p></div>
-          <div><h3>Research & Evidence Synthesis</h3><p>Systematic reviews, meta-analysis, structured extraction, critical appraisal and research workflow design.</p></div>
-          <div><h3>Business & Decision Analytics</h3><p>Market intelligence, opportunity analysis, financial planning, socioeconomic analysis and decision-support modelling.</p></div>
-        </div>
-      </div>
-    </section>
+    <section class="section detail-section detail-alt" id="project-monte-carlo"><div class="container detail-grid"><div><p class="eyebrow">PROJECT 02 · FINANCIAL RISK</p><h2>Monte Carlo Modelling &amp; Financial Risk</h2><p class="detail-lede">Five completed exercises exploring how uncertainty can be represented through repeated simulation.</p><p>The supplied notebooks cover coin-flipping probability, stock-price paths, Value at Risk at multiple confidence levels, net-income forecasting and capital-investment NPV. Taken together, they show how repeated simulation turns uncertain inputs into a range of possible outcomes rather than a single-point estimate. This helps illustrate forecast dispersion, downside exposure and the probability of an investment meeting a target, while making clear that results depend on the assumptions and distributions supplied to the model.</p><div class="detail-tags"><span>Python</span><span>Jupyter</span><span>Excel</span><span>Simulation</span><span>VaR</span><span>NPV</span></div><a class="button button-primary" href="downloads/Monte_Carlo_Exercises.zip" download>Download exercise files ↓</a></div><div class="detail-panel"><h3>Included exercises</h3><ol><li>Coin flipping simulation</li><li>Stock-price prediction model</li><li>Value at Risk assessment</li><li>Net-income forecast</li><li>Capital-investment NPV forecast</li></ol><p class="caveat">Scope note: these are learning exercises, not independently validated investment forecasts. Their assumptions and historical-data limitations should be reviewed before decision use.</p></div></div></section>
 
-    <section id="contact" class="section contact-section">
-      <div class="container contact-box">
-        <div><p class="eyebrow">CONTACT</p><h2>Have a research or analytics project?</h2><p>For collaboration, analytical support or project enquiries, contact me directly.</p><div class="contact-details"><a class="contact-pill" href="mailto:matthewolapade56@gmail.com">✉ matthewolapade56@gmail.com</a><a class="contact-pill" href="https://wa.me/2348034574086" target="_blank" rel="noopener">☏ WhatsApp: +234 803 457 4086</a></div></div>
-        <div class="contact-links"><a href="mailto:matthewolapade56@gmail.com">Email me ↗</a><a href="https://wa.me/2348034574086" target="_blank" rel="noopener">Message on WhatsApp ↗</a></div>
-      </div>
-    </section>
+    <section class="section detail-section detail-alt" id="project-sme-growth"><div class="container"><div class="sme-detail-copy"><p class="eyebrow">PROJECT 03 · STATISTICAL &amp; ECONOMETRIC RESEARCH</p><h2>UK SME Financing &amp; Economic Growth, 2011–2025</h2><p class="detail-lede">Client econometric research examining the relationship between SME financing and UK economic performance under changing macroeconomic conditions.</p><p>The study used 59 quarterly observations from 2011 Q2 to 2025 Q4. Real GDP and SME financing were obtained from the Office for National Statistics and Bank of England, alongside CPIH inflation and the Bank Rate. The analysis was conducted in RStudio and included descriptive statistics, Pearson correlation, stationarity testing, ARDL bounds testing and a first-differenced OLS model with Newey–West heteroskedasticity and autocorrelation-consistent standard errors.</p><div class="detail-tags"><span>R / RStudio</span><span>Time-series analysis</span><span>ADF &amp; PP tests</span><span>ARDL bounds</span><span>Newey–West HAC</span><span>CUSUM</span></div><div class="detail-panel"><h3>Selected empirical findings</h3><ul><li>ARDL bounds test: F = 1.9521, p = 0.5550; no evidence of cointegration.</li><li>Short-run model: R² = 0.8369.</li><li>Change in SME financing: coefficient −0.1829, p &lt; 0.001.</li><li>Change in CPIH inflation: coefficient 0.0074, p = 0.0012.</li><li>Change in Bank Rate: coefficient −0.0038, p = 0.3587; not statistically significant.</li></ul><p class="caveat">Interpretation note: the estimates describe short-run statistical associations, not causal effects. The project uses aggregate SME lending and a 59-observation quarterly sample. The client report and underlying working data are not published in this portfolio.</p></div></div><div class="detail-visual sme-detail-visual"><div class="gallery-grid gallery-wide sme-figure-gallery">
+<figure><img src="assets/sme-research/uk-real-gdp-trend.png" alt="Original Figure 4.1: Trend of economic growth in the United Kingdom, 2011 Q2 to 2025 Q4" loading="lazy"><figcaption>Figure 4.1. UK real GDP trend</figcaption></figure>
+<figure><img src="assets/sme-research/uk-sme-financing-trend.png" alt="Original Figure 4.2: Trend of SME financing in the United Kingdom, 2011 Q2 to 2025 Q4" loading="lazy"><figcaption>Figure 4.2. SME financing trend</figcaption></figure>
+<figure><img src="assets/sme-research/uk-cpih-inflation-trend.png" alt="Original Figure 4.3: Trend of inflation in the United Kingdom, 2011 Q2 to 2025 Q4" loading="lazy"><figcaption>Figure 4.3. CPIH inflation trend</figcaption></figure>
+<figure><img src="assets/sme-research/uk-bank-rate-trend.png" alt="Original Figure 4.4: Trend of Bank Rate in the United Kingdom, 2011 Q2 to 2025 Q4" loading="lazy"><figcaption>Figure 4.4. Bank Rate trend</figcaption></figure>
+<figure><img src="assets/sme-research/recursive-cusum-stability-test.png" alt="Original recursive CUSUM test for parameter stability" loading="lazy"><figcaption>Figure 4.5. Recursive CUSUM stability test</figcaption></figure>
+</div><p class="caveat">These are the figures embedded in the supplied Chapter Four, reproduced as supplied. Data sources identified in the dissertation: Office for National Statistics and Bank of England. Sample period: 2011 Q2–2025 Q4.</p></div></div></section>
+
+    <section class="section detail-section" id="project-cbn"><div class="container"><p class="eyebrow">PROJECT 04 · STATISTICAL ANALYSIS</p><h2>CBN Communication and Inflation in Nigeria</h2><p class="detail-lede narrow">An empirical study of whether monetary policy communication is associated with inflation dynamics in Nigeria, March 2015 to December 2025.</p><p>The analysis converted 56 Monetary Policy Committee communiqués into a communication index using FinBERT, VADER, Loughran–McDonald and hawkish/dovish text measures. Principal Component Analysis retained the first component, which explained 52.89% of the variation in the four measures. The index was matched to 130 monthly observations and examined using an ARDL framework, with exchange rate, Monetary Policy Rate and Brent crude oil price included as controls.</p><p>The reported communication-index coefficients were negative but statistically insignificant in both the short run and long run. Although the bounds test indicated a long-run relationship among the model variables, the results do not show that CBN communication independently reduced inflation. Exchange-rate changes had a significant short-run inflationary association.</p><div class="gallery-grid"><figure><img src="assets/cbn/inflation-trend.png" alt="Inflation trend chart" loading="lazy"><figcaption>Inflation trend</figcaption></figure><figure><img src="assets/cbn/exchange-rate-trend.png" alt="Exchange-rate trend chart" loading="lazy"><figcaption>Exchange-rate trend</figcaption></figure><figure><img src="assets/cbn/mpr-trend.png" alt="Monetary policy rate trend chart" loading="lazy"><figcaption>Monetary policy rate</figcaption></figure><figure><img src="assets/cbn/communication-index-trend.png" alt="Communication index trend chart" loading="lazy"><figcaption>Communication index</figcaption></figure></div><p class="caveat">The source manuscript and chart outputs are available in the project materials. The portfolio presents the reported results as study findings, not as independently re-estimated results. It does not make a causal claim that communication reduced inflation.</p></div></section>
+
+    <section class="section detail-section detail-alt" id="project-maryland"><div class="container"><p class="eyebrow">PROJECT 05 · SOCIOECONOMIC ANALYSIS</p><h2>Crime &amp; Socioeconomic Patterns in Maryland</h2><p class="detail-lede narrow">An exploratory county-level analysis of crime and socioeconomic patterns in Maryland from 2015 to 2020.</p><p>The project compares crime indicators with measures including median household income and unemployment. Trend charts, county comparisons and cluster-oriented visualisations are used to identify patterns and differences that may warrant further investigation.</p><p>The central purpose is exploratory: to examine whether crime patterns vary alongside socioeconomic conditions, not to claim that income or unemployment causes crime. The available project materials have limitations in the underlying source-data bundle, and the crime outcome units and provenance require confirmation before stronger statistical conclusions can be drawn.</p><div class="gallery-grid gallery-wide"><figure><img src="assets/maryland/socioeconomic-crime-clusters.png" alt="Socioeconomic crime clusters" loading="lazy"><figcaption>Socioeconomic crime clusters</figcaption></figure><figure><img src="assets/maryland/crime-income.png" alt="Crime and income comparison" loading="lazy"><figcaption>Crime and income</figcaption></figure><figure><img src="assets/maryland/crime-unemployment.png" alt="Crime and unemployment comparison" loading="lazy"><figcaption>Crime and unemployment</figcaption></figure><figure><img src="assets/maryland/crime-trend.png" alt="Crime trend chart" loading="lazy"><figcaption>Crime trends</figcaption></figure><figure><img src="assets/maryland/average-crime-rate.png" alt="Average crime rate chart" loading="lazy"><figcaption>Average crime rate</figcaption></figure><figure><img src="assets/maryland/median-household-income.png" alt="Median household income chart" loading="lazy"><figcaption>Median household income</figcaption></figure></div><p class="caveat">These visualisations support exploratory comparison. They do not establish that socioeconomic factors cause changes in crime.</p></div></section>
+
+    <section class="section detail-section" id="project-ai"><div class="container detail-grid"><div><p class="eyebrow">PROJECT 06 · DATA &amp; AI</p><h2>AI &amp; Operations Research Evidence Pipeline</h2><p class="detail-lede">A structured approach to evidence identification, extraction and synthesis.</p><p>The framework separates quantitative synthesis from qualitative synthesis, recognising that evidence should only be pooled when outcomes and methods are sufficiently comparable.</p><div class="detail-tags"><span>Screening</span><span>Data extraction</span><span>Evidence synthesis</span><span>Research quality</span></div></div><div class="detail-visual"><img src="assets/ai-or-evidence-pipeline.svg" alt="AI and Operations Research evidence pipeline" loading="lazy"></div></div></section>
+
+    <section class="section detail-section detail-alt" id="project-market"><div class="container detail-grid"><div><p class="eyebrow">PROJECT 07 · BUSINESS RESEARCH</p><h2>Market Opportunity Mapping</h2><p class="detail-lede">A workflow for moving from observed problems to testable business opportunities.</p><p>The research framework moves from observed business and customer problems to candidate opportunity themes through problem collection, clustering and prioritisation. It then sets out a validation pathway using buyer interviews, evidence of economic impact and willingness-to-pay tests.</p><p>The visual summarises the sequence from problem discovery to opportunity validation. Its key message is that an interesting problem is only a starting point: commercial potential remains a hypothesis until customers demonstrate a clear need and willingness to pay.</p><div class="detail-tags"><span>Market research</span><span>Opportunity mapping</span><span>Validation</span></div></div><div class="detail-visual"><img src="assets/market-opportunity-map.svg" alt="Market opportunity mapping workflow" loading="lazy"></div></div></section>
+
+    <section class="section detail-section" id="project-river"><div class="container detail-grid"><div><p class="eyebrow">PROJECT 08 · ENVIRONMENTAL ANALYTICS</p><h2>River Trent Environmental Evidence Framework</h2><p class="detail-lede">Combining environmental measurements with habitat and spatial-temporal context.</p><p>The framework brings together water-quality indicators, River Habitat Survey observations and upstream/downstream context. It proposes trend and multivariate analysis to triangulate signals while keeping causal claims within the limits of the evidence.</p><div class="detail-tags"><span>Water quality</span><span>Habitat data</span><span>PCA</span><span>Environmental research</span></div></div><div class="detail-visual"><img src="assets/hydropower-analysis-pipeline.svg" alt="River Trent environmental evidence framework" loading="lazy"></div></div></section>
+
+    <section class="section detail-section detail-alt" id="project-jakarta"><div class="container detail-grid image-detail"><div><p class="eyebrow">PROJECT 09 · APPLIED RESEARCH</p><h2>Jakarta Water Crisis</h2><p class="detail-lede">A visual research asset addressing water-related challenges in an urban environmental context.</p><p>The current portfolio package contains the research visual but not the underlying report or source notes. The project is therefore presented as a research communication asset rather than a fully documented empirical study.</p></div><div class="detail-photo"><img src="assets/jakarta-water-crisis.webp" alt="Jakarta water crisis research visual" loading="lazy"></div></div></section>
+
+    <section class="section detail-section" id="project-niger"><div class="container detail-grid image-detail"><div><p class="eyebrow">PROJECT 10 · APPLIED RESEARCH</p><h2>Niger Delta Oil Spills</h2><p class="detail-lede">A visual research asset focused on oil-spill issues and environmental significance in the Niger Delta.</p><p>The current portfolio package contains the research visual but not the underlying report or source notes. The project is presented transparently as a visual research asset.</p></div><div class="detail-photo"><img src="assets/niger-delta-oil-spills.webp" alt="Niger Delta oil spills research visual" loading="lazy"></div></div></section>
+
+    <section class="section about-section" id="about"><div class="container about-grid"><div><p class="eyebrow">ABOUT THIS PORTFOLIO</p><h2>Analytical thinking, made practical<span class="heading-period">.</span></h2></div><div class="about-copy"><p>This portfolio brings together selected work involving financial models, statistical and socioeconomic analysis, research workflows, and applied environmental questions.</p><p>The work is presented with attention to method, assumptions and the limits of interpretation. Where the available material is a framework or visual output rather than a fully documented empirical project, that distinction is stated clearly.</p><div class="principles"><div><span>01</span><strong>Evidence-led</strong><small>Make the basis of a conclusion visible.</small></div><div><span>02</span><strong>Method-conscious</strong><small>Match methods to the question and data.</small></div><div><span>03</span><strong>Decision-oriented</strong><small>Connect analysis to practical use.</small></div></div></div></div></section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Have a project or opportunity in mind?</h2><p>For collaboration, project discussions or professional enquiries, use the contact links configured for this portfolio.</p></div><div class="contact-actions" id="contact-actions"><p class="contact-pending">Contact links will appear here once configured.</p></div></div></section>
   </main>
 
-  <footer><div class="container footer-wrap"><span>© 2026 Matthew Olapade</span><span>Data • Research • Advanced Analytics</span></div></footer>
-  <script src="script.js"></script>
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#top">Matthew Olapade<span>Selected work &amp; portfolio</span></a><p>Built for clarity, evidence and professional review.</p><a href="#top" class="back-top">Back to top ↑</a><span class="copyright">© <span id="year">2026</span> Matthew Olapade</span></div></footer>
 </body>
 </html>
-

@@ -1,66 +1,61 @@
-# Matthew Olapade — Data, Research & Advanced Analytics Portfolio
+# Matthew Olapade — Portfolio Website
 
-A static HTML/CSS/JavaScript portfolio designed for GitHub Pages. The site has no build step or package dependencies.
+A lightweight, responsive, static portfolio built with semantic HTML, CSS and vanilla JavaScript. No server-side runtime, database, third-party JavaScript, analytics tracker or contact-form backend is required.
 
-## Repository structure
+## Contents
 
-```text
-.
-├── index.html
-├── styles.css
-├── script.js
-├── .nojekyll
-├── README.md
-├── assets/
-│   ├── matthew-olapade-portrait.jpg
-│   ├── cbn/
-│   ├── uk-sme/
-│   ├── maryland/
-│   ├── market-opportunity-map.svg
-│   ├── ai-or-evidence-pipeline.svg
-│   ├── hydropower-analysis-pipeline.svg
-│   └── other project visuals
-└── projects/
-    ├── cbn-communication.html
-    ├── uk-sme-financing.html
-    ├── beeston-hydropower.html
-    ├── ai-or-portfolio.html
-    ├── taaa-meta-analysis.html
-    ├── maryland-crime.html
-    ├── market-opportunity.html
-    ├── uk-restaurant-fpa.html
-    └── public-impact / research-communication pages
-```
-
-## Publish on GitHub Pages
-
-1. Sign in to GitHub and create a new **public repository** named `matthew-olapade-portfolio` (or another name you prefer).
-2. Extract this ZIP on your computer or phone. Upload the **contents inside** the `matthew-olapade-portfolio` folder to the repository root. Do not upload only the ZIP file and do not nest the site inside an extra folder. `index.html` must sit at the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then click **Save**.
-6. Wait for the Pages deployment to finish. GitHub will show the published URL in **Settings → Pages**. A project repository usually uses `https://YOUR-USERNAME.github.io/matthew-olapade-portfolio/`.
-7. Open the URL on both desktop and mobile. Test the email link, WhatsApp link, project links and all image loads.
-
-### Alternative: GitHub web upload
-
-From the repository page, use **Add file → Upload files**, drag in all site files and folders from the extracted folder, and commit to `main`. If the browser upload has trouble with the large poster images, use GitHub Desktop or Git.
-
-## Contact
-
-- Email: matthewolapade56@gmail.com
-- WhatsApp: +234 803 457 4086 (`https://wa.me/2348034574086`)
-
-## Project and evidence policy
-
-- Do not commit confidential client data, personal information, restricted raw datasets or proprietary source files.
-- The site includes selected visual outputs rather than full source datasets.
-- Market-opportunity themes are hypotheses requiring buyer validation, not established product-market fit.
-- The Sokoto maternal-mortality project is a proposed intervention, not an impact evaluation.
-- The AI/OR page labels figures from the working manuscript as pending source-level verification.
-- Maryland maps are descriptive; they do not establish causality. Confirm the source and units of the crime measure before external publication.
-- Hydropower analysis describes observed patterns and associations; it does not assert that hydropower caused every observed environmental change.
+- `index.html` — portfolio and project pages
+- `styles.css` — responsive visual system
+- `script.js` — navigation, project filters and contact-link rendering
+- `site-config.js` — verified contact details (currently blank)
+- `assets/` — supplied and optimised portfolio images and diagrams
+- `downloads/` — FP&A workbook and Monte Carlo exercise files
+- `projects.json` — structured project catalogue, including the UK SME econometric research project
+- `404.html` — friendly not-found page
+- `_headers`, `netlify.toml` — security headers for compatible static hosts
 
 ## Local preview
 
-Open `index.html` in a browser. For a local web server, run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+You can open `index.html` directly, or run a local static server from this folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Before public launch
+
+1. Open `site-config.js` and add only verified email, LinkedIn and GitHub URLs. Leave unavailable fields blank.
+2. Confirm the profile wording, project ownership, project dates and all claims with Matthew.
+3. Add source datasets, scripts, reports or repository links only where they can be shared and verified.
+4. Replace or supplement research visuals with source citations and explanatory notes if the underlying studies are to be presented as completed empirical projects.
+5. Confirm the final domain before adding a canonical URL and sitemap.
+
+## Deploy to GitHub Pages
+
+1. Create or open the intended GitHub repository.
+2. Upload the contents of this folder to the repository root (not the parent folder).
+3. Commit and push to the chosen branch.
+4. In **Settings → Pages**, select **Deploy from a branch**, choose the branch and `/ (root)`, then save.
+5. Wait for the Pages deployment and test the published URL on mobile and desktop.
+
+GitHub Pages serves static files but does not let this repository set arbitrary HTTP response headers. The restrictive CSP meta policy in `index.html` still applies, but `frame-ancestors` and HSTS must be configured at a supporting CDN or host if required. Do not claim that GitHub Pages applies `_headers` or `netlify.toml`.
+
+## Deploy to Netlify or Cloudflare Pages
+
+Publish this folder as the site root. Both `_headers` and `netlify.toml` provide security-header configuration for compatible hosting. Verify the actual response headers after deployment; hosting behaviour can vary by plan and configuration.
+
+## Security posture and limitations
+
+- Static-only architecture: no database, authentication, user uploads, server-side form processing or application API.
+- No third-party runtime scripts, fonts, embeds or trackers.
+- Content Security Policy restricts resource loading to this origin.
+- External contact links are validated against expected HTTPS URL patterns and opened with `noopener noreferrer`.
+- No secrets or API keys are required or included.
+- Keep the hosting account protected with MFA, restrict repository write access, review changes before publishing, and keep any future dependencies updated.
+- A static site reduces the attack surface but cannot guarantee immunity from all attacks. Account compromise, malicious repository changes, registrar/DNS compromise, host-level incidents and vulnerabilities in future added components remain possible.
+
+## Project evidence policy
+
+The site distinguishes between a model workbook, completed learning exercises, visual analysis, methodological frameworks and research visuals. Do not describe a framework as a completed empirical study or a learning exercise as a validated investment model. Expand project descriptions only when supporting files and evidence are available.
